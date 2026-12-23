@@ -1,0 +1,52 @@
+[
+  {
+    "case_id": "case_01_standard",
+    "input_text": "Vendor: Acme AI\nDate: 2026-12-20\nStipend: ₹20000\nTax: 0",
+    "expected": {
+      "vendor": "Acme AI",
+      "date": "2026-12-20",
+      "amount": 20000.0,
+      "tax": 0.0
+    }
+  },
+  {
+    "case_id": "case_02_comma_currency",
+    "input_text": "Vendor: BluePeak Systems\nDate: 2026-12-22\nStipend: ₹20,000\nTax: 0",
+    "expected": {
+      "vendor": "BluePeak Systems",
+      "date": "2026-12-22",
+      "amount": 20000.0,
+      "tax": 0.0
+    }
+  },
+  {
+    "case_id": "case_03_slash_date",
+    "input_text": "Vendor: DocuFlow Labs\nDate: 24/12/2026\nStipend: ₹15,500\nTax: 500",
+    "expected": {
+      "vendor": "DocuFlow Labs",
+      "date": "2026-12-24",
+      "amount": 15500.0,
+      "tax": 500.0
+    }
+  },
+  {
+    "case_id": "case_04_missing_optional_tax",
+    "input_text": "Vendor: Northstar Systems\nDate: 2026-12-23\nStipend: ₹18,000",
+    "expected": {
+      "vendor": "Northstar Systems",
+      "date": "2026-12-23",
+      "amount": 18000.0,
+      "tax": 0.0
+    }
+  },
+  {
+    "case_id": "case_05_decimal_amount",
+    "input_text": "Vendor: VectorGrid Pvt Ltd\nDate: 21-12-2026\nStipend: ₹12,250.50\nTax: 250.50",
+    "expected": {
+      "vendor": "VectorGrid Pvt Ltd",
+      "date": "2026-12-21",
+      "amount": 12250.5,
+      "tax": 250.5
+    }
+  }
+]
